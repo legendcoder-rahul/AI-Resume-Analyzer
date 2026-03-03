@@ -1,0 +1,18 @@
+@use './style/Button.scss';
+
+/* CSS Boilerplate */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    background-color: #1d1d1d;
+    color: rgb(250, 250, 250);
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
